@@ -1,10 +1,3 @@
-# habitrev-releases
-Official releases for HabitRev habit tracking app
-
-## Setting Up the Public Releases Repo
-
-**Create a README in `habitrev-releases`:**
-
 # HabitRev - Official Releases
 
 Download the latest version of HabitRev habit tracking app.
